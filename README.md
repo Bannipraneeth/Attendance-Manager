@@ -1,6 +1,6 @@
-Name           : PRANEETH REDDY CHITTIM REDDY
-College Name   : ANIL NEERUKONDA INSTITUTE OF TECHNOLOGY AND SCIENCES (ANITS)
-Contact Number : 7386724745
+- Name           : PRANEETH REDDY CHITTIM REDDY
+- College Name   : ANIL NEERUKONDA INSTITUTE OF TECHNOLOGY AND SCIENCES (ANITS)
+- Contact Number : 7386724745
 # Employee Attendance System
 
 A comprehensive attendance tracking system with role-based access control for employees and managers. Built with React, Redux Toolkit, Node.js, Express, and MongoDB.
