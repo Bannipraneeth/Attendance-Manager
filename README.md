@@ -279,7 +279,7 @@ ISC
 
 ## Author
 
-Your Name
+CH PRANEETH
 
 ---
 
